@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101512">
+  <title>FitnessTracker — тренировки</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="js/domain.js"></script>
+  <script defer src="js/storage.js"></script>
+  <script defer src="js/app.js"></script>
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">F</div>
+        <div>
+          <p class="brand-title">FitnessTracker</p>
+          <span class="demo-tag">Демонстрационный режим · без авторизации</span>
+        </div>
+      </div>
+      <div class="role-controls" aria-label="Демонстрационный аккаунт">
+        <div class="role-switch" role="group" aria-label="Выберите роль">
+          <button class="role-button" type="button" data-role="trainer" aria-pressed="false">Тренер</button>
+          <button class="role-button" type="button" data-role="client" aria-pressed="false">Подопечный</button>
+        </div>
+        <select class="account-select" id="account-select" aria-label="Демонстрационный аккаунт"></select>
+      </div>
+    </header>
+
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="eyebrow" id="role-eyebrow">Панель тренера</p>
+        <h1 id="page-title">Ваши тренировки под контролем</h1>
+        <p class="hero-copy" id="page-description"></p>
+      </div>
+      <aside class="demo-notice">Демо-режим: роли не являются защищёнными аккаунтами. Данные хранятся только в этом браузере.</aside>
+    </section>
+
+    <p class="notice" id="notice" role="status" aria-live="polite" hidden></p>
+    <p class="storage-error" id="storage-error" role="alert" hidden></p>
+    <div id="view"></div>
+  </main>
+</body>
+</html>
